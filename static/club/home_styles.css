@@ -1,0 +1,99 @@
+body {
+    background-color: #effff9;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    color: #3a574f;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #3f7d63;
+    margin-bottom: 30px;
+    text-shadow: 0 0 6px #4caf50a6;
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #449f7e;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+    text-shadow: 0 0 4px #449f7e99;
+}
+
+
+.clubs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.club-card {
+    background-color: #fffdfa;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    padding: 25px 30px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.club-card:hover {
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+}
+
+
+.club-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #36765e;
+    text-align: center;
+}
+
+
+.club-card h4 {
+    font-weight: 600;
+    color: #587f71;
+    margin: 5px 0 15px;
+}
+
+
+.club-card p {
+    font-size: 0.95rem;
+    color: #516a5e;
+    margin: 5px 0 15px;
+    text-align: center;
+}
+
+
+.join-button {
+    background-color: #45b18a;
+    color: #fff;
+    text-shadow: #fff 0px 0px 3px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    user-select: none;
+}
+
+.join-button:hover {
+    background-color: #228460;
+    transform: translateY(-2px);
+}
+

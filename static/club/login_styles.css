@@ -1,0 +1,89 @@
+body {
+    background-color: #e2fffa;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    color: #3a574f;
+}
+
+.login-container h2 {
+    text-align: center;
+    color:#3b7c6a;
+    text-shadow: 0 0 4px #49be9d99;
+    font-size: 2rem;
+}
+
+.login-container form {
+    margin: 0 auto;
+    max-width: 450px;
+    width: 90%;
+    padding: 40px 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 6px 8px rgba(6, 62, 41, 0.355);
+    transition: box-shadow 0.3s ease;
+}
+
+.login-container form:hover {
+    box-shadow: 0 16px 16px rgba(6, 62, 41, 0.355);
+}
+
+.login-container label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #587f71;
+}
+
+.login-container input,
+.login-container textarea,
+.login-container select {
+    width: 425px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #e9faf4;
+    color: #000000;
+    font-size: 1rem;
+    transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+
+.login-container input:focus,
+.login-container textarea:focus,
+.login-container select:focus {
+    border-color: #53be97;
+    outline: none;
+    background-color: #e0f5ed;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #45b18a;
+    color: #fff;
+    text-shadow:#fff 0px 0px 3px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-container button:hover {
+    background-color: #228460;
+    transform: translateY(-2px);
+}
+
+.login-container p {
+    text-align: center;
+    margin-top: 20px;
+    color: #587f71;
+}
+
+.login-container a {
+    color: #67b498;
+}

@@ -1,0 +1,95 @@
+body {
+    background-color: #1a2b26;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    color: #e8fff6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #b9ffde;
+    letter-spacing: 1px;
+    text-shadow: 3px 1px 8px #1f513e;
+    margin-bottom: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+form {
+    background: linear-gradient(180deg, #28423b, #1c332b);
+    padding: 35px 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+}
+
+form p {
+    margin: 15px 0;
+    width: 100%;
+    color: #a0ffdc;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background-color: #162c25;
+    color: #c6ffe4;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+    font-family: inherit;
+}
+
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #3d8f71;
+    cursor: pointer;
+    margin-left: 150px;
+    margin-top: -25px;
+}
+
+button {
+    margin-top: 25px;
+    background-color: #3d8f71;
+    color: #fff;
+    padding: 12px 0;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-shadow: #fff 0px 0px 3px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #368065;
+    transform: translateY(-2px);
+}
+
+a {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+}

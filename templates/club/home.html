@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME🏠</title>
+    <link rel="stylesheet" href="{% static 'club/home_styles.css' %}">
+</head>
+<body>
+    {% if user %}
+    <a href="{% url 'profile' user.id %}">Profile</a>
+
+        <h1>Welcome, {{ user.username }}!</h1>
+    {% endif %}
+    <h2>
+        Join a school club right now! 🎉
+    </h2>
+
+    <div class="clubs">
+        {% for club in clubs %}
+        <div class="club-card">
+            <h3>{{ club.name }}</h3>
+            {% for mentor in club.mentors.all %}
+            <h4>Leader: {{ mentor.first_name }} {{ mentor.last_name }}</h4>
+            {% endfor %}
+            <p>Members: {{ club.students.count }}</p>
+            <p>{{ club.description }}</p>
+
+            {% if club in user_clubs %}
+                <p>A member ✅</p>
+            {% else %}
+                <a href="{% url 'join_club' club.id %}" class="join-button">Join</a>
+            {% endif %}
+
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

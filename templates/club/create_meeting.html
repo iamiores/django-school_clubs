@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating meeting</title>
+    <link rel="stylesheet" href="{% static 'club/meeting_styles.css' %}">
+</head>
+<body>
+    <a href="{% url 'profile' user.id %}">back</a>
+    
+    <div class="container">
+        <h2>Create a new meeting:</h2>
+        <form method="post">
+            {% csrf_token %}
+            <label for="club">Club:</label>
+            <select name="club" id="club" required>
+                {% for club in clubs %}
+                    <option value="{{ club.id }}">{{ club.name }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="date">Date:</label>
+            <input type="date" name="date" id="date" required>
+
+            <label for="start_time">Start time:</label>
+            <input type="time" name="start_time" id="starttime" required>
+
+            <label for="end_time">End time:</label>
+            <input type="time" name="end_time" id="endtime" required>
+
+            <label for="location">Location:</label>
+            <input type="text" name="location" id="location" required>
+
+            <button type="submit">Create</button>
+        </form>
+    </div>
+</body>
+
+</html>

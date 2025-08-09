@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile of {{ student.user.username }}</title>
+    <link rel="stylesheet" href="{% static 'club/profile_styles.css' %}">
+</head>
+<body>
+    <a href="{% url 'home' %}" class="home-link">Home</a>
+    <h2>{{ student.user.username }}'s profile</h2>
+    <div class="profile-info">
+        <p class="infolabel">First Name:</p>
+        <p class="infodone">{{ student.first_name }}</p>
+        <p class="infolabel">Last Name:</p>
+        <p class="infodone">{{ student.last_name }}</p>
+        <p class="infolabel">Classroom:</p>
+        <p class="infodone">{{ student.classroom }}</p>
+        <a href="{% url 'logout' %}" class="logout">Logout</a>
+    </div>
+    <div class="clubs">
+        <h3>Clubs</h3>
+        <ul>
+            {% for club in student.clubs.all %}
+            <div class="card">
+                <li>{{ club.name }}</li>
+            </div>
+            {% empty %}
+                <li>No clubs joined yet.</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="meetings">
+        <h3>Meetings</h3>
+        <ul>
+            {% for meeting in meetings %}
+            <div class="card">
+                <li><b>{{ meeting.club.name }}</b> - {{ meeting.date }} from {{ meeting.start_time }} to {{ meeting.end_time }} at {{ meeting.location }}</li>
+                <li><a href="{% url 'create_activity' meeting.id %}" class="button">Create activity</a></li>
+            </div>
+            {% empty %}
+                <li>No meetings scheduled.</li>
+            {% endfor %}
+        </ul>
+        <hr>
+        <div class="crt-meet">
+            <a href="{% url 'create_meeting' %}" class="create-meeting">Create meeting</a>
+        </div>
+    </div>
+
+    <div class="activities">
+        <h3>Your Activities</h3>
+        <ul>
+            {% for activity in activities %}
+            <div class="card">
+                <li>Meeting on {{ activity.meeting.date }} ({{ activity.meeting.club.name }}): {{ activity.task }}</li>
+                    {% if activity.completed %}
+                        <li class="compl">Completed! :)</li>
+                    {% else %}
+                        <li class="notcompl">Not completed! :(</li>
+                    {% endif %}
+            </div>
+            {% empty %}
+                <li>No activity logs found.</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>

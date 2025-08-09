@@ -1,0 +1,133 @@
+body {
+    background-color: #1a2b26;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #e8fff6;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #b9ffde;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+    text-shadow: 3px 1px 8px #1f513e;
+    margin-bottom: 25px;
+}
+
+.button {
+    background-color: #274d42;
+    color: #c6ffe4;
+    text-shadow: #0f2e26  0px 0px 3px;
+    padding: 1px 5px;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    user-select: none;
+}
+
+.button:hover {
+    background-color: #3a6c5b;
+    transform: translateY(-2px);
+}
+
+.logout, .create-meeting {
+    background-color: #2e8d6a;
+    color: #fff;
+    text-shadow: #fff 0px 0px 3px;
+    padding: 5px 15px;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-decoration: none;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    user-select: none;
+}
+
+.crt-meet {
+    text-align: center;
+}
+
+.logout:hover, .create-meeting:hover {
+    background-color: #45b18a;
+    transform: translateY(-2px);
+}
+
+.profile-info {
+    background-color: #223731;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    padding: 20px 45px;
+    width: 350px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.infolabel {
+    font-weight: bold;
+    color: #a0ffdc;
+    margin-top: 5px;
+}
+
+.infodone {
+    color: #c6ffe4;
+    margin-bottom: 15px;
+}
+
+.clubs, .meetings, .activities {
+    background-color: #1e2e29;
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 400px;
+    margin: 12px auto;
+}
+
+.clubs {
+    background: linear-gradient(180deg, #223731, #1e2e29);
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #a0ffdc;
+    margin-top: 5px;
+    text-align: center;
+    text-shadow: 0 0 4px #1f513e;
+}
+
+li {
+    text-align: center;
+    list-style-type: none;
+    margin-right: 35px;
+    color: #b9ffde;
+    margin-bottom: 5px;
+    
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+hr {
+   border: 1px solid #1e2e29;
+}
+
+.compl {
+    color: #39e39b;
+    font-weight: bold;
+}
+
+.notcompl {
+    color: #ff6a6a;
+    font-weight: bold;
+}
